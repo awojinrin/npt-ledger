@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or the data, please cite the paper and the dataset."
+title: "npt-ledger: companion code for the cross-operator drilling NPT ledger"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Ibrahim
+    given-names: Bilal
+  - family-names: "[Second author family name]"
+    given-names: "[Second author given name]"
