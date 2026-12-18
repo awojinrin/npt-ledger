@@ -2,7 +2,7 @@
 
 Companion code for:
 
-> Ibrahim, B., and [Second Author]. *A Cross-Operator Nonproductive-Time Ledger From 835,000 Public Drilling
+> Ibrahim, B., and Awojinrin, G. *A Cross-Operator Nonproductive-Time Ledger From 835,000 Public Drilling
 > Report-Days: Zero-Shot Decision Models Versus Classical Machine Learning.* Submitted to SPE Drilling & Completion.
 
 The data (ledger, benchmark, model outputs) are archived separately on Zenodo: **DOI: [to be added]**.
