@@ -3,6 +3,16 @@ message: "If you use this code or the data, please cite the paper and the datase
 title: "npt-ledger: companion code for the cross-operator drilling NPT ledger"
 version: 1.0.0
 license: MIT
+repository-code: https://github.com/awojinrin/npt-ledger
+references:
+  - type: dataset
+    title: "Cross-Operator Drilling Nonproductive-Time (NPT) Ledger and Expert-Labeled Benchmark, v1.0"
+    doi: 10.5281/zenodo.25394033
+    authors:
+      - family-names: Ibrahim
+        given-names: Bilal
+      - family-names: Awojinrin
+        given-names: Gbenga
 authors:
   - family-names: Ibrahim
     given-names: Bilal
